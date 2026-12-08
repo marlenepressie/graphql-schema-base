@@ -2129,3 +2129,10 @@ type 392 {
   status: String!
   updatedAt: DateTime
 }
+
+""" Telemetry payload node 6094 """
+type 18034 {
+  id: ID!
+  status: String!
+  updatedAt: DateTime
+}
